@@ -1,0 +1,157 @@
+{
+  "manual_id": "e98a36b1493a",
+  "archivo": "M_MXZ-NA4_SERVICE_.pdf",
+  "paginas": [
+    4
+  ],
+  "extracted_at": "2026-07-03T11:27:53.105Z",
+  "tablas": [
+    {
+      "modelo_unidad_exterior": "MXZ-2C20NA2-U1/U4",
+      "filas": [
+        {
+          "tipo_unidad": "Wall mounted",
+          "modelo_interior": "MSZ-FE**NA",
+          "capacidades_compatibles": [
+            "09",
+            "12"
+          ]
+        },
+        {
+          "tipo_unidad": "Wall mounted",
+          "modelo_interior": "MSZ-FH**NA",
+          "capacidades_compatibles": [
+            "06",
+            "09",
+            "12",
+            "15"
+          ]
+        },
+        {
+          "tipo_unidad": "Wall mounted",
+          "modelo_interior": "MSZ-FH**NA2",
+          "capacidades_compatibles": []
+        },
+        {
+          "tipo_unidad": "Wall mounted",
+          "modelo_interior": "MSZ-FS**NA",
+          "capacidades_compatibles": [
+            "06",
+            "09",
+            "12",
+            "15"
+          ]
+        },
+        {
+          "tipo_unidad": "Wall mounted",
+          "modelo_interior": "MSZ-GE**NA",
+          "capacidades_compatibles": [
+            "06",
+            "09",
+            "12",
+            "15"
+          ]
+        },
+        {
+          "tipo_unidad": "Wall mounted",
+          "modelo_interior": "MSZ-GL**NA-U1",
+          "capacidades_compatibles": [
+            "06",
+            "09",
+            "12",
+            "15"
+          ]
+        },
+        {
+          "tipo_unidad": "Wall mounted",
+          "modelo_interior": "MSZ-EF**NA-U1",
+          "capacidades_compatibles": [
+            "09",
+            "12",
+            "15"
+          ]
+        },
+        {
+          "tipo_unidad": "Floor standing",
+          "modelo_interior": "MFZ-KA**NA",
+          "capacidades_compatibles": [
+            "09",
+            "12"
+          ]
+        },
+        {
+          "tipo_unidad": "Floor standing",
+          "modelo_interior": "MFZ-KJ**NA-U1",
+          "capacidades_compatibles": [
+            "09",
+            "12",
+            "15"
+          ]
+        },
+        {
+          "tipo_unidad": "4-way cassette",
+          "modelo_interior": "SLZ-KA**NA.TH",
+          "capacidades_compatibles": [
+            "09",
+            "12"
+          ]
+        },
+        {
+          "tipo_unidad": "4-way cassette",
+          "modelo_interior": "SLZ-KF**NA.TH",
+          "capacidades_compatibles": [
+            "09",
+            "12"
+          ]
+        },
+        {
+          "tipo_unidad": "4-way cassette",
+          "modelo_interior": "PLA-A**BA6",
+          "capacidades_compatibles": []
+        },
+        {
+          "tipo_unidad": "4-way cassette",
+          "modelo_interior": "PLA-A**EA7",
+          "capacidades_compatibles": []
+        },
+        {
+          "tipo_unidad": "Ceiling concealed",
+          "modelo_interior": "SEZ-KD**NA4.TH",
+          "capacidades_compatibles": [
+            "09",
+            "12",
+            "15"
+          ]
+        },
+        {
+          "tipo_unidad": "Ceiling concealed",
+          "modelo_interior": "PEAD-A**AA8",
+          "capacidades_compatibles": [
+            "09",
+            "12"
+          ]
+        },
+        {
+          "tipo_unidad": "Ceiling suspended",
+          "modelo_interior": "PCA-A**KA6.TH",
+          "capacidades_compatibles": []
+        },
+        {
+          "tipo_unidad": "Multi-position",
+          "modelo_interior": "MVZ-A**AA4",
+          "capacidades_compatibles": [
+            "12"
+          ]
+        },
+        {
+          "tipo_unidad": "Multi-position",
+          "modelo_interior": "SVZ-KP**NA",
+          "capacidades_compatibles": [
+            "12"
+          ]
+        }
+      ],
+      "pagina": 4
+    }
+  ]
+}

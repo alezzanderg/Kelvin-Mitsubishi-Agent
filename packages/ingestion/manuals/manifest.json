@@ -1,0 +1,36 @@
+{
+  "manuales": [
+    {
+      "archivo": "OBH950A.pdf",
+      "titulo": "Service Manual Indoor Unit MSZ-GX/MSY-GX NL Series (No. OBH950 Revised Edition A)",
+      "tipo": "service_manual",
+      "familia": "M-Series",
+      "modelos": [
+        "MSZ-GX06NL", "MSZ-GX09NL", "MSZ-GX12NL", "MSZ-GX15NL",
+        "MSZ-GX18NL", "MSZ-GX24NL", "MSZ-GX30NL", "MSZ-GX36NL",
+        "MSY-GX09NL", "MSY-GX12NL", "MSY-GX15NL", "MSY-GX18NL",
+        "MSY-GX24NL", "MSY-GX30NL", "MSY-GX36NL"
+      ],
+      "refrigerante": "R454B",
+      "version": "OBH950-A"
+    },
+    {
+      "archivo": "M_MXZ-NA4_SERVICE_.pdf",
+      "titulo": "Service Manual Outdoor Unit MXZ Multi-Zone NA Series (No. OBH702 Revised Edition R)",
+      "tipo": "service_manual",
+      "familia": "MXZ",
+      "modelos": [
+        "MXZ-2C20NA2", "MXZ-2C20NA3", "MXZ-2C20NA4",
+        "MXZ-3C24NA", "MXZ-3C24NA2", "MXZ-3C24NA3", "MXZ-3C24NA4",
+        "MXZ-3C30NA", "MXZ-3C30NA2", "MXZ-3C30NA3", "MXZ-3C30NA4",
+        "MXZ-4C36NA", "MXZ-4C36NA2", "MXZ-4C36NA3", "MXZ-4C36NA4",
+        "MXZ-5C42NA", "MXZ-5C42NA2", "MXZ-5C42NA3",
+        "MXZ-2C20NAHZ", "MXZ-2C20NAHZ2", "MXZ-2C20NAHZ3",
+        "MXZ-3C24NAHZ", "MXZ-3C24NAHZ2", "MXZ-3C24NAHZ3", "MXZ-3C24NAHZ4",
+        "MXZ-3C30NAHZ", "MXZ-3C30NAHZ2", "MXZ-3C30NAHZ3", "MXZ-3C30NAHZ4"
+      ],
+      "refrigerante": "R410A",
+      "version": "OBH702-R"
+    }
+  ]
+}
